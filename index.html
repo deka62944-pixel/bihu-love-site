@@ -1,0 +1,133 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Rongali Bihu ❤️</title>  <!-- Google Font -->  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+    }
+
+    body{
+      background: linear-gradient(135deg,#ff416c,#ff4b2b);
+      color:white;
+      text-align:center;
+      overflow-x:hidden;
+    }
+
+    .container{
+      padding:40px 20px;
+    }
+
+    h1{
+      font-size:2.8rem;
+      font-weight:700;
+      margin-bottom:10px;
+    }
+
+    .subtitle{
+      font-size:1.2rem;
+      opacity:0.9;
+    }
+
+    .images{
+      display:flex;
+      justify-content:center;
+      gap:25px;
+      flex-wrap:wrap;
+      margin-top:40px;
+    }
+
+    .images img{
+      width:130px;
+      height:130px;
+      object-fit:cover;
+      border-radius:20px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.4);
+      transition:0.4s;
+    }
+
+    .images img:hover{
+      transform:scale(1.1) rotate(3deg);
+    }
+
+    .card{
+      margin-top:50px;
+      padding:30px;
+      background:rgba(255,255,255,0.15);
+      border-radius:25px;
+      backdrop-filter: blur(12px);
+      box-shadow:0 15px 40px rgba(0,0,0,0.4);
+      max-width:500px;
+      margin-left:auto;
+      margin-right:auto;
+    }
+
+    .btn{
+      margin-top:25px;
+      padding:12px 28px;
+      border:none;
+      border-radius:30px;
+      background:white;
+      color:#ff416c;
+      font-weight:600;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#ffe3ec;
+      transform:scale(1.05);
+    }
+
+    .hidden-msg{
+      margin-top:20px;
+      display:none;
+      font-size:1.2rem;
+    }
+
+    footer{
+      margin-top:60px;
+      font-size:0.9rem;
+      opacity:0.8;
+    }
+
+  </style></head><body>  <div class="container"><h1>🌸 Happy Rongali Bihu ❤️</h1>
+<p class="subtitle">To the most special person in my life 💖</p>
+
+<!-- Assamese Elements -->
+<div class="images">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Gamosa_Assam.jpg" alt="Gamosa">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Japi_Assam.jpg" alt="Japi">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Dhol_Assam.jpg" alt="Dhol">
+</div>
+
+<!-- Message Card -->
+<div class="card">
+  <p>
+    This Rongali Bihu, I just want to say... 💕<br><br>
+    You are the reason behind my smile, my happiness, and my peace.
+    Like the rhythm of dhol and the beauty of Bihu,
+    you make my life colorful and full of joy. 🌸
+  </p>
+
+  <button class="btn" onclick="showMessage()">Tap for Surprise 😏</button>
+
+  <div class="hidden-msg" id="loveMsg">
+    I love you so much ❤️<br>
+    Happy Bihu, my jaan 💖✨
+  </div>
+</div>
+
+<footer>
+  Made with ❤️ for you
+</footer>
+
+  </div>  <script>
+    function showMessage(){
+      document.getElementById('loveMsg').style.display = 'block';
+    }
+  </script></body>
+</html>
